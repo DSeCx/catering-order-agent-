@@ -191,23 +191,3 @@ npm run build
 MIT License — free to use, modify, and distribute.
 
 ---
-
-## 🏆 Hackathon Details
-
-- **Event:** Code Without Barriers Hackathon
-- **Organizer:** iD8NXT
-- **Problem Statement:** AI-Powered Multi-Agent System for Smart Catering Operations (iNextLabs)
-- **Team:** [Your Team Name]
-
----
-
-## 📬 Contact
-
-Built with ❤️ for the Code Without Barriers Hackathon.  
-For questions, reach out via the hackathon platform.
-
----
-
-<div align="center">
-  <strong>Powered by Groq AI · Built on React · Designed for Scale</strong>
-</div>
